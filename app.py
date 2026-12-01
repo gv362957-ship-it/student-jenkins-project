@@ -8,7 +8,7 @@ if __name__ == "__main__":
 
     result = multiply(num1, num2)
 
-    print("Welcome to Jenkins Day 2 Practical")
+    print("Updated through Jenkins Poll SCM")
     print("Python Multiplication Application")
     print("Number 1:", num1)
     print("Number 2:", num2)
